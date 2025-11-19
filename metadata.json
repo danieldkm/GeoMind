@@ -1,0 +1,7 @@
+{
+  "name": "GeoMind - AI Map Assistant",
+  "description": "An interactive map-based chatbot powered by Gemini 2.5 Flash and Gemini 3 Pro. Features real-time location awareness, Google Maps grounding, and Google Search integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
